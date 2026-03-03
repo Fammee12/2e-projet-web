@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> WOMEN.mg </title>
+    <link rel="stylesheet" href="css.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="estilo.css" />
+    <link rel="stylesheet" href="slide.css" />
+    <script src="panier.js" async></script>
+    <link rel="stylesheet" href="fontawesome-free-6.2.0-web/css/all.css" />
+</head>
+
+<body>
+    <section id="Home">
+        <nav>
+            <div class="logo">
+                <img src="image/logo.png" />
+            </div>
+
+            <ul>
+                <li><a href="#Home"> Accueil </a></li>
+                <li><a href="#Apropos"> A propos </a></li>
+                <li><a href="produit.html"> Nos produits </a></li>
+                <li><a href="#Evenement"> Evénements </a></li>
+                <li><a href="#Order"> Contact </a></li>
+            </ul>
+
+            <div class="search-bar">
+                <input type="text" id="search" placeholder="Recherche..." onkeyup="filterProducts()">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            </div>
+        </nav>
+    </section>
+   
+
+    <section id="accueil">
+
+        <div class="main">
+
+            <div class="men_text">
+                <h1>CHAQUE GESTE D' <span> HYGIENE </span> <br> </h1>
+                <h2> EST UN PAS VERS LA <span> CONFIANCE </span> </h2>
+            </div>
+
+            <div class="main_image">
+                <img src="image/milieu.jpg">
+            </div>
+
+        </div>
+
+        <p>
+            Mes Dames, prenez soin de vous, chaque jours compte, <br> Choisissez
+            <span> WOMEN </span> pour faire plaisir à votre corps!
+        </p>
+
+
+    </section>
+
+    <div class="app" id="Apropos">
+        <h1> A propos de nous </h1>
+
+    </div>
+
+    <div class="carousel">
+
+        <div class="list">
+
+            <div class="item" style="background-image: url(image/1.png);">
+
+                <div class="content">
+
+                    <div class="title"> Nos Objectifs </div>
+                    <div class="des"> .De faire comprendre aux femmes lavaleur de leurs corps <br> .De leur montrer des
+                        produits qu’elles en auront peut-être besoin.
+                        <br> .De donner des conseils à des femmes sur leurs “skin care” <br> .De leurs proposer des
+                        produits qui sont compatibles à leurs peaux
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(image/2.png);">
+
+                <div class="content">
+                    <div class="title">Qui sommes nous?</div>
+                    <div class="des"> WOMEN est une boutique en ligne qui vent des produits d'hygiène des femnes <br>
+                        Ouvert depuis 12 Novembre 2024 à Anjomakely-Antananarivo102 <br> Women est en collaboration avec
+                        presque tous les marques des produits
+                        de beautés <br> Et composé par quelques groupes de femmes qui sont passionnées par l'hygiène
+                        corporelle.</div>
+                </div>
+
+            </div>
+
+            <div class="item" style="background-image: url(image/3.png);">
+
+                <div class="content">
+                    <div class="title"> Nos Services </div>
+                    <div class="des"> .Travail: 6j/7, de 7h à 21h <br>. Livraison à domicile (frais à partir de 3000ar)
+                        <br>
+                        .Service après vente <br> .Proposition des produits qui sont le mieux pour votre peau <br>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="item" style="background-image: url(image/4.png);">
+
+                <div class="content">
+                    <div class="title"> Nos Cibles </div>
+                    <div class="des"> .Les femmes qui aiment prendre soin de son corps <br> .Les femmes qui sont
+                        passionnées par les produits
+                        (cosmétiques ou naturels) <br> .Les gens qui aiment mettre en valeur sa peau <br> .Les gens qui
+                        adorent le "skin care"</div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!--next prev button-->
+        <div class="arrows">
+            <button class="prev">
+                < </button>
+                    <button class="next"> > </button>
+        </div>
+
+
+        <!-- time running -->
+        <div class="timeRunning"></div>
+
+    </div>
+    <script src="app.js"></script>
+
+
+
+    <!--Menu-->
+    <div class="produits" id="prod">
+        <h1> Nos produits</h1>
+
+    </div>
+
+    <div class="contenedor">
+        <!-- Contenedor de elementos -->
+        <div class="contenedor-items">
+            <div class="item">
+                <span class="titulo-item"> Deodorant Dove</span>
+                <img src="image/deodo.jfif" alt="" class="img-item">
+                <span class="precio-item"> 30.000 Ar</span>
+                <button class="boton-item"> Commander </button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Deodorant Nivea </span>
+                <img src="image/nivea.jpg" alt="" class="img-item">
+                <span class="precio-item"> 20.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Parfum Secret</span>
+                <img src="image/deosec.jfif" alt="" class="img-item">
+                <span class="precio-item">40.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Parfum Boss </span>
+                <img src="image/boss.jpg" alt="" class="img-item">
+                <span class="precio-item">50.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Game Elseve </span>
+                <img src="image/gameelse.jpg" alt="" class="img-item">
+                <span class="precio-item">120.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Oreal Paris </span>
+                <img src="image/orealparis.AVIF" alt="" class="img-item">
+                <span class="precio-item">150.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Crème Dove </span>
+                <img src="image/dove.jpg" alt="" class="img-item">
+                <span class="precio-item">125.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item1">
+                <h1> LIVRAISON GRATUITE </h1> <br>
+                <h2> Pour des achats plus de <br> <span> 300.000 Ar </span></h2> <br> <br>
+                <p>. <span> -30% </span> sur les totals des achats pour ceux qui utilisent leurs carte de fidélités </p>
+
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Crème Nivea</span>
+                <img src="image/creme.jfif" alt="" class="img-item">
+                <span class="precio-item"> 30.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Crème Mixa </span>
+                <img src="image/mixa.jpg" alt="" class="img-item">
+                <span class="precio-item">25.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Crème La Rosée </span>
+                <img src="image/rosée.png" alt="" class="img-item">
+                <span class="precio-item">20.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Crème Hydralin</span>
+                <img src="image/hydralin.jpg" alt="" class="img-item">
+                <span class="precio-item">20.000 Ar </span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Serviette </span>
+                <img src="image/serviette.jfif" alt="" class="img-item">
+                <span class="precio-item"> 15.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Brosse </span>
+                <img src="image/brosse.jpg" alt="" class="img-item">
+                <span class="precio-item"> 10.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Rasoir electrique </span>
+                <img src="image/ras.webp" alt="" class="img-item">
+                <span class="precio-item">20.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item2">
+                <h1> Ne Ratez pas les évennements de l'année</h1> <br>
+                <li> Evennement Noël 2024</li>
+                <li> Offre de fin d'année 2024</li>
+                <li> GiveAway Janvier 2025</li>
+                <li> Grand Tombola 2025</li>
+
+
+            </div>
+
+            <div class="item">
+                <span class="titulo-item"> Savon Lark </span>
+                <img src="image/lark.webp" alt="" class="img-item">
+                <span class="precio-item"> 5000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Savon Fa </span>
+                <img src="image/fa.jpg" alt="" class="img-item">
+                <span class="precio-item"> 3000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Gel Intime </span>
+                <img src="image/Intima.jpeg" alt="" class="img-item">
+                <span class="precio-item"> 20.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+            <div class="item">
+                <span class="titulo-item"> Gel Douche </span>
+                <img src="image/geldouche.jfif" alt="" class="img-item">
+                <span class="precio-item"> 15.000 Ar</span>
+                <button class="boton-item">Commander</button>
+            </div>
+        </div>
+
+        <!-- Carrito de Compras -->
+        <div class="carrito" id="carrito">
+            <div class="header-carrito">
+                <h2> Votre panier </h2>
+            </div>
+
+            <div class="carrito-items">
+                <!-- 
+                        <div class="carrito-item">
+                            <img src="img/boxengasse.png" width="80px" alt="">
+                            <div class="carrito-item-detalles">
+                                <span class="carrito-item-titulo">Box Engasse</span>
+                                <div class="selector-cantidad">
+                                    <i class="fa-solid fa-minus restar-cantidad"></i>
+                                    <input type="text" value="1" class="carrito-item-cantidad" disabled>
+                                    <i class="fa-solid fa-plus sumar-cantidad"></i>
+                                </div>
+                                <span class="carrito-item-precio">$15.000,00</span>
+                            </div>
+                           <span class="btn-eliminar">
+                                <i class="fa-solid fa-trash"></i>
+                           </span>
+                        </div>
+                        <div class="carrito-item">
+                            <img src="img/skinglam.png" width="80px" alt="">
+                            <div class="carrito-item-detalles">
+                                <span class="carrito-item-titulo">Skin Glam</span>
+                                <div class="selector-cantidad">
+                                    <i class="fa-solid fa-minus restar-cantidad"></i>
+                                    <input type="text" value="3" class="carrito-item-cantidad" disabled>
+                                    <i class="fa-solid fa-plus sumar-cantidad"></i>
+                                </div>
+                                <span class="carrito-item-precio">$18.000,00</span>
+                            </div>
+                           <button class="btn-eliminar">
+                                <i class="fa-solid fa-trash"></i>
+                           </button>
+                        </div>
+                         -->
+            </div>
+            <div class="carrito-total">
+                <div class="fila">
+                    <strong> Prix total </strong>
+                    <span class="carrito-precio-total">
+                        $120.000,00
+                    </span>
+                </div>
+                <button class="btn-pagar"> Confirmer <i class="fa-solid fa-bag-shopping"></i> </button>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+
+
+    <section class="evenement" id="Evenement">
+        <h1> Evénements de l'années </h1>
+
+        <div class="slider">
+            <div class="list">
+                <div class="item">
+                    <img src="image/ev1.png" alt="">
+                </div>
+                <div class="item">
+                    <img src="image/ev2.png" alt="">
+                </div>
+                <div class="item">
+                    <img src="image/ev3.png" alt="">
+                </div>
+                <div class="item">
+                    <img src="image/ev4.png" alt="">
+                </div>
+            </div>
+            <div class="buttons">
+                <button id="prev">
+                    < </button>
+                        <button id="next">></button>
+            </div>
+        </div>
+
+        <script src="slide.js"></script>
+
+
+
+    </section>
+
+
+    <!--Order-->
+
+    <div class="order" id="Order">
+        <h1> Contact </h1>
+
+
+        <div class="order_main">
+
+            <div class="order_image">
+                <img src="image/logo.png">
+            </div>
+
+
+            <form id="form" method="post">
+
+                <div class="input">
+                    <p>Nom</p>
+                    <input type="text" id="nom" placeholder="Votre nom" required>
+                    <p>Prénom</p>
+                    <input type="text" id="prenom" placeholder="Votre prenom" required>
+                </div>
+
+                <div class="input">
+                    <p>Email</p>
+                    <input type="email" id="email" placeholder="Votre adresse email" required>
+                </div>
+
+
+                <div class="input">
+                    <p>Numéro</p>
+                    <input id="phone" placeholder="Votre numéro" required>
+                </div>
+
+                <div class="input1">
+                    <p> Description</p>
+                    <select name="desc" required>
+                        <option> </option>
+                        <option> Confirmation de commande </option>
+                        <option> Demande de conseil </option>
+                        <option> Information sur un produits </option>
+                    </select>
+                </div>
+
+                <div class="input2">
+                    <p>Adresse</p>
+                    <input id="adresse" placeholder="Votre adresse" required>
+                </div>
+
+                <div class="order_btn">
+                    <input type="submit" value="confirmer">
+                </div>
+
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script>
+        var form = document.getElementById('form')
+        form.addEventListener('submit', function (e) {
+            e.preventDefault()
+            alert('Formulaire prise en charge, on vous contactera bientôt.WOMEN vous remercie! ')
+        })
+
+
+
+
+
+
+
+    </script>
+
+    <!--Footer-->
+
+    <footer id="footer">
+        <div class="footer_main">
+
+
+
+            <div class="footer_tag">
+                <h2>Lien rapide</h2>
+                <a href="#Home">
+                    <p>Acceuil</p>
+                </a>
+                <a href="#Apropos">
+                    <p>A propos</p>
+                </a>
+                <a href="#prod">
+                    <p>Nos produits</p>
+                </a>
+                <a href="#Evenement">
+                    <p>Evénements</p>
+                </a>
+                <a href="#Order">
+                    <p>Contact</p>
+                </a>
+            </div>
+
+            <div class="footer_tag">
+                <h2>Contact</h2>
+                <p>034 90 113 51</p>
+                <p>034 18 922 96</p>
+                <p>Women@gmail.com</p>
+                <p>WOMEN.mg</p>
+            </div>
+
+            <div class="footer_tag">
+                <h2>Notre services</h2>
+                <p>Livraison rapide</p>
+                <p> conseils sur nos produits </p>
+                <p> 6j/7 de 7h à 21h </p>
+
+
+            </div>
+
+            <div class="footer_tag">
+                <h2>Follows</h2>
+                <p> 6,9K followers </p>
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+
+            </div>
+
+        </div>
+
+        <p class="end">Design by<span><i class="fa-solid fa-face-grin"></i> Famenontsoa_RAZEVASON </span></p>
+
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
